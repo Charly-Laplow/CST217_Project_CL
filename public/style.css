@@ -1,0 +1,39 @@
+ body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #008aff;
+  text-align: center;
+}
+
+header, footer {
+  	text-align: center;
+}
+
+h1 {
+  color: rgb(47, 235, 1);
+}
+
+nav a {
+ 	color: #cc8500;
+  	text-decoration: none;
+  	margin: 0 10px;
+}
+
+nav a.active {
+  font-weight: bold;
+  border-bottom: 2px solid #0b72b9;
+}
+
+ul, ol{
+  padding-left: 1.5rem;
+  list-style-type: disc;
+  list-style-position: outside;
+}
+
+ul, li { border: 1px dashed rgba(0,0,0,0.2); }
+
+main.content {
+  max-width: 68ch;
+  margin: 0 auto;
+  padding: 1rem;
+}
